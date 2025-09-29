@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Opcional: estilos globais */
+body {
+  font-family: 'Inter', sans-serif;
+}
+main{
+  margin: 0 auto;
+  width: 100%;
+  max-width: 1200px;
+  background-color: red;
+}
+
